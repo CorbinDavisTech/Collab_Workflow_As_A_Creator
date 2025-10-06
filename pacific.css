@@ -3,19 +3,19 @@
 }
 
 body {
-    background-color: #EAEAEA;
-    color: #666666;
+    background-color: #3b3b3b;
+    color: #d6d6d6;
     font-family: Arial, Helvetica, sans-serif;
 }
 header {
-    background-color: #002171;
+    background-color: #003ac2;
     /*background-image: url(sunset.jpg);
     background-position: right;
     background-repeat: no-repeat;*/
     height: 120px;
     padding-top: 30px;
     padding-left: 3em;
-    color: #FFFFFF;
+    color: #ffffff;
     text-align: center;
 }
 header a {
@@ -23,13 +23,13 @@ header a {
 
 }
 header a:link {
-    color: #FFFFFF;
+    color: #929292;
 }
 header a:visited {
-    color: #FFFFFF;
+    color: #929292;
 }
 header a:hover {
-    color: #90C7E3;
+    color: #d4d4d4;
 }
 nav {
     font-weight: bold;
@@ -57,7 +57,7 @@ nav a{
     text-decoration: none;
 }
 main {
-    background-color: #FFFFFF;
+    background-color: #808080;
     margin-left: 190px;
     padding: 1px 20px 20px 30px;
     display: block;
@@ -78,7 +78,7 @@ h1 {
 }
 h2 {
     font-family: Georgia, 'Times New Roman', serif;
-    color: #1976D2;
+    color: #f7f7f7;
     text-shadow: 1px 1px 1px #CCCCCC;
 }
 h3 {
@@ -93,7 +93,7 @@ dt {
 }
 footer {
     margin-left: 190px;
-    background-color: #FFFFFF;
+    background-color: #6d6d6d;
     padding: 2em;
     font-size: 75%;
     font-style: italic;
@@ -112,7 +112,7 @@ footer {
     margin-right: auto;
     width: 80%;
     background-color: #90C7E3;
-    background-image: linear-gradient(to bottom, #FFFFFF, #90C7E3);
+    background-image: linear-gradient(to bottom, #535353, #a5a5a5);
     background-repeat: no-repeat;
     border: 1px solid #000033;
     min-width: 960px;
